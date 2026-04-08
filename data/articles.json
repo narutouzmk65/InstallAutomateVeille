@@ -1,0 +1,1931 @@
+[
+  {
+    "title": "Optimizing GPU and Compute Costs for AI and Machine Learning Workloads",
+    "url": "https://dev.to/datta_kharad_3fd1383b5036/optimizing-gpu-and-compute-costs-for-ai-and-machine-learning-workloads-4nid",
+    "date": "2026-04-08T06:28:32.000Z",
+    "source": "Dev.to Cloud",
+    "type": "article",
+    "summary": "As the demand for Artificial Intelligence (AI) and Machine Learning (ML) continues to surge, organizations are increasingly relying on powerful computing resources such as Graphics Processing Units (GPUs) and cloud-based compute instances to train and deploy their models. However, the costs associat...",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Why White Label Crypto Exchange Software Is the Smartest Choice for Startups",
+    "url": "https://dev.to/michael_clarke_a5d5489c8b/why-white-label-crypto-exchange-software-is-the-smartest-choice-for-startups-563n",
+    "date": "2026-04-08T06:21:46.000Z",
+    "source": "Dev.to DevOps",
+    "type": "article",
+    "summary": "The cryptocurrency industry continues to expand, opening new opportunities for startups that want to launch their trading platforms. However, developing a crypto exchange from the ground up often requires advanced technical skills, long development timelines, and a significant financial investment, ...",
+    "categories": []
+  },
+  {
+    "title": "Building an ML-Powered Notification Router on AWS: A Production Architecture Guide",
+    "url": "https://dev.to/yadab_sutradhar/building-an-ml-powered-notification-router-on-aws-a-production-architecture-guide-42fm",
+    "date": "2026-04-08T06:20:56.000Z",
+    "source": "Dev.to AWS",
+    "type": "article",
+    "summary": "Author Bio: ML Engineer specializing in real-time ML systems and serverless architectures on AWS. Built production notification routing systems, processing millions of events daily.\nIntroduction\nThe Problem\nSolution Architecture\nCore Components\nML Pipeline\nImplementation\nLessons Learned\nPerformance\n...",
+    "categories": [
+      "AWS",
+      "Serverless",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Responsible AI and Ethical AI Practices on AWS",
+    "url": "https://dev.to/datta_kharad_3fd1383b5036/responsible-ai-and-ethical-ai-practices-on-aws-1beh",
+    "date": "2026-04-08T06:20:31.000Z",
+    "source": "Dev.to AWS",
+    "type": "article",
+    "summary": "As artificial intelligence (AI) becomes increasingly pervasive in our daily lives, the need for responsible and ethical AI practices has never been more critical. With AI technologies having the potential to significantly impact businesses, societies, and individuals, it’s essential that organizatio...",
+    "categories": [
+      "AWS",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Dead Man's Switch Monitoring for Scripts: Stop Silent Failures Before They Happen",
+    "url": "https://dev.to/quietpulse-social/dead-mans-switch-monitoring-for-scripts-stop-silent-failures-before-they-happen-5c43",
+    "date": "2026-04-08T06:17:15.000Z",
+    "source": "Dev.to DevOps",
+    "type": "article",
+    "summary": "Dead Man's Switch Monitoring for Scripts: Stop Silent Failures Before They Happen\n\n\nYour cron job runs every hour. It usually finishes in 5 minutes. But what happens when it hangs, crashes silently, or gets stuck waiting for a resource? Traditional uptime monitoring won’t catch this — your server is...",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Expert Cybersecurity Services & Compliance Solutions",
+    "url": "https://dev.to/cybersigma/expert-cybersecurity-services-compliance-solutions-mld",
+    "date": "2026-04-08T06:17:08.000Z",
+    "source": "Dev.to Cloud",
+    "type": "article",
+    "summary": "CyberSigma offers advanced cybersecurity consulting and compliance solutions to protect businesses from evolving digital threats. Our expert services include VAPT (Vulnerability Assessment & Penetration Testing), PCI DSS compliance, ISO certification support, cloud security testing, and risk managem...",
+    "categories": [
+      "Security"
+    ]
+  },
+  {
+    "title": "Cloud Gaming Showdown: Xbox Cloud vs GeForce NOW vs PlayStation Portal (2026)",
+    "url": "https://dev.to/techpulselab/cloud-gaming-showdown-xbox-cloud-vs-geforce-now-vs-playstation-portal-2026-1dnl",
+    "date": "2026-04-08T06:07:54.000Z",
+    "source": "Dev.to Cloud",
+    "type": "article",
+    "summary": "Cloud gaming has been \"the future\" for about seven years now. In 2026, three services are genuinely competitive: Microsoft's Xbox Cloud Gaming, NVIDIA's GeForce NOW, and Sony's PlayStation Portal (with PS5 cloud streaming). We tested all three extensively to see which one actually delivers on the pr...",
+    "categories": []
+  },
+  {
+    "title": "S3 Is Starting to Feel Like a File System — But Not Quite",
+    "url": "https://dev.to/aws-builders/s3-is-starting-to-feel-like-a-file-system-but-not-quite-14l4",
+    "date": "2026-04-08T05:59:19.000Z",
+    "source": "Dev.to DevOps",
+    "type": "article",
+    "summary": "If you've worked with S3 long enough, you already know this — it's not really a file system.\nWe treat it like one. We talk about folders, files, paths. But under the hood,  it doesn't behave like a traditional file system — and that gap shows up pretty quickly when you try to use tools that expect o...",
+    "categories": [
+      "AWS"
+    ]
+  },
+  {
+    "title": "TFS to Azure DevOps Migration Tools: How to Preserve Data Integrity, History, and Traceability",
+    "url": "https://dev.to/jay_ahuja_0281/tfs-to-azure-devops-migration-tools-how-to-preserve-data-integrity-history-and-traceability-4k8f",
+    "date": "2026-04-08T05:54:53.000Z",
+    "source": "Dev.to DevOps",
+    "type": "article",
+    "summary": "Migrating from Team Foundation Server (TFS) to Azure DevOps is not just a platform transition. It’s a data integrity and traceability challenge.\nOrganizations are not simply moving code. They are moving:\nYears of engineering history\nWork item hierarchies and dependencies\nTest plans and validation re...",
+    "categories": [
+      "Azure",
+      "DevOps"
+    ]
+  },
+  {
+    "title": "What Production Agent Architecture Actually Requires (Most OpenClaw Setups Don't Have It)",
+    "url": "https://dev.to/thebrierfox/what-production-agent-architecture-actually-requires-most-openclaw-setups-dont-have-it-da3",
+    "date": "2026-04-08T05:24:53.000Z",
+    "source": "Dev.to DevOps",
+    "type": "article",
+    "summary": "There's a gap between an OpenClaw agent that works and an OpenClaw agent that works reliably in production.\nThe difference isn't the model. It's the architecture around the model.\nMost operators discover this gap only after something goes wrong: the agent lost context in a critical moment, persisted...",
+    "categories": []
+  },
+  {
+    "title": "Your OpenClaw Agent Is Executing Shell Commands With Zero Validation. Here's Why That's a Problem.",
+    "url": "https://dev.to/thebrierfox/your-openclaw-agent-is-executing-shell-commands-with-zero-validation-heres-why-thats-a-problem-2ehf",
+    "date": "2026-04-08T05:24:23.000Z",
+    "source": "Dev.to DevOps",
+    "type": "article",
+    "summary": "When you enable exec access in OpenClaw, you're giving an AI model the ability to run shell commands on your machine. Your files. Your credentials. Your network. Your hardware.\nMost operators know this abstractly. Fewer think carefully about what it means when the agent is running autonomously — exe...",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Why OpenClaw Agents Lose Their Minds Mid-Session (And What It Takes to Fix It)",
+    "url": "https://dev.to/thebrierfox/why-openclaw-agents-lose-their-minds-mid-session-and-what-it-takes-to-fix-it-3dek",
+    "date": "2026-04-08T05:24:18.000Z",
+    "source": "Dev.to DevOps",
+    "type": "article",
+    "summary": "If you've run an OpenClaw agent through a long session — a multi-step research task, an autonomous build pipeline, anything that takes more than 30 minutes — you've probably seen it.\nThe agent starts forgetting. Instructions it acknowledged early in the session start getting ignored. Response qualit...",
+    "categories": []
+  },
+  {
+    "title": "Sandboxes para agentes de código: qué es Freestyle y por qué me importa",
+    "url": "https://dev.to/jtorchia/sandboxes-para-agentes-de-codigo-que-es-freestyle-y-por-que-me-importa-p22",
+    "date": "2026-04-08T05:21:29.000Z",
+    "source": "Dev.to DevOps",
+    "type": "article",
+    "summary": "En 2005, cuando administraba el cyber café a los 14 años, tuve mi primera lección sobre procesos que corren sin supervisión. Un cliente había dejado un script ejecutándose — algo que descargaba archivos, decía — y cuando lo encontré media hora después había consumido todo el ancho de banda del local...",
+    "categories": []
+  },
+  {
+    "title": "How CrowdStrike is Accelerating Exposure Evaluation as Adversaries Gain Speed",
+    "url": "https://dev.to/mark0_617b45cda9782a/how-crowdstrike-is-accelerating-exposure-evaluation-as-adversaries-gain-speed-10ck",
+    "date": "2026-04-08T05:09:45.000Z",
+    "source": "Dev.to Cloud",
+    "type": "article",
+    "summary": "Modern adversaries are significantly reducing breakout times, with some moving in under 30 minutes, necessitating faster vulnerability response. Traditional periodic scanning cycles often create an architectural delay, leaving organizations exposed between scans. CrowdStrike’s Continuous Visibility ...",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Cracks in the Bedrock: Escaping the AWS AgentCore Sandbox",
+    "url": "https://dev.to/mark0_617b45cda9782a/cracks-in-the-bedrock-escaping-the-aws-agentcore-sandbox-51e1",
+    "date": "2026-04-08T05:07:15.000Z",
+    "source": "Dev.to AWS",
+    "type": "article",
+    "summary": "⚠️ Region Alert: UAE/Middle East\nSecurity researchers have identified significant security boundaries and resilience issues within Amazon Bedrock AgentCore. The investigation focused on the Code Interpreter's sandbox isolation mode, which was found to be bypassable using DNS tunneling. This allowed ...",
+    "categories": [
+      "AWS",
+      "Security"
+    ]
+  },
+  {
+    "title": "What Production Agent Architecture Actually Requires (Most Setups Don't Have It)",
+    "url": "https://dev.to/thebrierfox/what-production-agent-architecture-actually-requires-most-setups-dont-have-it-2b69",
+    "date": "2026-04-08T05:03:13.000Z",
+    "source": "Dev.to DevOps",
+    "type": "article",
+    "summary": "There's a gap between an OpenClaw agent that works and an OpenClaw agent that works reliably in production.\nThe difference isn't the model. It's the architecture around the model.\nMost operators discover this gap only after something goes wrong: the agent lost context in a critical moment, persisted...",
+    "categories": []
+  },
+  {
+    "title": "Your Agent Is Executing Shell Commands With Zero Validation",
+    "url": "https://dev.to/thebrierfox/your-agent-is-executing-shell-commands-with-zero-validation-2hdp",
+    "date": "2026-04-08T05:03:01.000Z",
+    "source": "Dev.to DevOps",
+    "type": "article",
+    "summary": "When you enable exec access in OpenClaw, you're giving an AI model the ability to run shell commands on your machine. Your files. Your credentials. Your network. Your hardware.\nMost operators know this abstractly. Fewer think carefully about what it means when the agent is running autonomously — exe...",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Why Your Agent Loses Its Mind Mid-Session (And What It Takes to Fix It)",
+    "url": "https://dev.to/thebrierfox/why-your-agent-loses-its-mind-mid-session-and-what-it-takes-to-fix-it-2b10",
+    "date": "2026-04-08T05:02:23.000Z",
+    "source": "Dev.to DevOps",
+    "type": "article",
+    "summary": "If you've run an OpenClaw agent through a long session — a multi-step research task, an autonomous build pipeline, anything that takes more than 30 minutes — you've probably seen it.\nThe agent starts forgetting. Instructions it acknowledged early in the session start getting ignored. Response qualit...",
+    "categories": []
+  },
+  {
+    "title": "2026 Nebility Spring New Arrivals Review: These 5 Lingerie Pieces Are Worth Adding to Your Cart",
+    "url": "https://dev.to/ersajay/2026-nebility-spring-new-arrivals-review-these-5-lingerie-pieces-are-worth-adding-to-your-cart-17fj",
+    "date": "2026-04-08T04:51:14.000Z",
+    "source": "Dev.to DevOps",
+    "type": "article",
+    "summary": "The season of spring is the perfect time to update your wardrobe, and it's also time to change your close-fitting underwear. Nebility's 2026 spring new product series has been fully launched. This new product continues the brand's consistent characteristic of combining comfort and fashion, and there...",
+    "categories": []
+  },
+  {
+    "title": "Running Agentic AI at Scale on Google Kubernetes Engine",
+    "url": "https://dev.to/gde/running-agentic-ai-at-scale-on-google-kubernetes-engine-2540",
+    "date": "2026-04-08T04:15:15.000Z",
+    "source": "Dev.to Cloud",
+    "type": "article",
+    "summary": "The AI industry crossed an inflection point. We stopped asking \"can the model answer my question?\" and started asking \"can the system complete my goal?\" That shift from inference to agency changes everything about how we build, deploy, and scale AI in the cloud.\nGoogle Kubernetes Engine (GKE) has qu...",
+    "categories": [
+      "GCP",
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Building a Secure RAG Pipeline on AWS: A Step-by-Step Implementation Guide",
+    "url": "https://dev.to/aws-builders/building-a-secure-rag-pipeline-on-aws-a-step-by-step-implementation-guide-31ik",
+    "date": "2026-04-08T04:08:51.000Z",
+    "source": "Dev.to AWS",
+    "type": "article",
+    "summary": "When you are connecting your company’s internal data to Large Language models through RAG, APIs, SQL, etc., are you sure that it is completely safe? There might be contracts signed with the LLM providers, that your data should not be used for any training or auditing, but is that all enough? Can the...",
+    "categories": [
+      "AWS",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Is Railway Reliable for Laravel Apps in 2026?",
+    "url": "https://dev.to/stackandsails/is-railway-reliable-for-laravel-apps-in-2026-1ep9",
+    "date": "2026-04-08T04:05:00.000Z",
+    "source": "Dev.to Cloud",
+    "type": "article",
+    "summary": "You can deploy a Laravel app on Railway. The harder question is whether you should trust it with a production Laravel application that actually matters to your business.\nBased on Railway’s own Laravel guidance, Laravel’s production requirements, and a steady stream of documented platform failures, t...",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "I Built an Open-Source Visual Kubernetes Orchestration Platform — No YAML Required",
+    "url": "https://dev.to/mohit_nagaraj/i-built-an-open-source-visual-kubernetes-orchestration-platform-no-yaml-required-26hm",
+    "date": "2026-04-08T02:49:08.000Z",
+    "source": "Dev.to Kubernetes",
+    "type": "article",
+    "summary": "If you've ever stared at a 400-line Kubernetes YAML file at 2am trying to figure out why your service can't reach its database, this post is for you.\nI'm a founding engineer, I kept running into the same problem: Kubernetes is incredibly powerful, but it's also brutally complex to get right. The lea...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Understanding Kubernetes OOMKilled Errors and How to Fix Them",
+    "url": "https://dev.to/aicontentlab/understanding-kubernetes-oomkilled-errors-and-how-to-fix-them-17mf",
+    "date": "2026-04-08T02:00:19.000Z",
+    "source": "Dev.to Kubernetes",
+    "type": "article",
+    "summary": "Photo by David Pupăză on Unsplash\nKubernetes is a powerful container orchestration system, but like any complex system, it's not immune to errors. One of the most frustrating issues that can arise in a Kubernetes cluster is the \"OOMKilled\" error, where a pod is terminated due to excessive memory usa...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Understanding Prometheus PromQL Queries",
+    "url": "https://dev.to/aicontentlab/understanding-prometheus-promql-queries-56k5",
+    "date": "2026-04-08T02:00:17.000Z",
+    "source": "Dev.to Kubernetes",
+    "type": "article",
+    "summary": "Mastering Prometheus PromQL Queries for Efficient Monitoring\n\n\n\n  \n  \n  Introduction\n\n\nAs a DevOps engineer, have you ever struggled to make sense of the vast amounts of data generated by your monitoring system? Perhaps you've found yourself drowning in a sea of metrics, unsure of how to extract mea...",
+    "categories": [
+      "DevOps"
+    ]
+  },
+  {
+    "title": "LLMKube Now Deploys Any Inference Engine, Not Just llama.cpp",
+    "url": "https://dev.to/defilan/llmkube-now-deploys-any-inference-engine-not-just-llamacpp-fpm",
+    "date": "2026-04-08T01:03:15.000Z",
+    "source": "Dev.to Kubernetes",
+    "type": "article",
+    "summary": "LLMKube started as a Kubernetes operator for llama.cpp. You define a Model, define an InferenceService, and the controller handles GPU scheduling, health probes, model downloads, and Prometheus metrics. It works well for GGUF models.\nBut llama.cpp isn't the only inference engine. vLLM has PagedAtten...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Greenfield EKS: Choosing Standard EKS vs EKS Auto Mode Without Legacy Baggage",
+    "url": "https://dev.to/jajera/greenfield-eks-choosing-standard-eks-vs-eks-auto-mode-without-legacy-baggage-39f3",
+    "date": "2026-04-07T23:35:59.000Z",
+    "source": "Dev.to Kubernetes",
+    "type": "article",
+    "summary": "Greenfield EKS: Choosing Standard EKS vs EKS Auto Mode Without Legacy Baggage\n\n\nIf you are standing up your first Amazon EKS cluster and you are not dragging along years of Terraform modules, custom AMIs, or a mandated node strategy from another team, the choice between Standard EKS (you own how nod...",
+    "categories": [
+      "AWS",
+      "DevOps"
+    ]
+  },
+  {
+    "title": "The Autonomous SRE: How TaoNode Guardian Protects Bittensor Validator ROI with a Zero-Trust Kubernetes Operator",
+    "url": "https://dev.to/claudio_botelho_bdc0a8dea/the-autonomous-sre-how-taonode-guardian-protects-bittensor-validator-roi-with-a-zero-trust-17pa",
+    "date": "2026-04-07T23:22:17.000Z",
+    "source": "Dev.to Cloud",
+    "type": "article",
+    "summary": "A Zero-Trust control-loop architecture for Bittensor validator resilience, predictive telemetry, and risk reduction.\nbeclaud.io Engineering - Cloud Architecture Series\nFor Bittensor validators, infrastructure degradation is not just an operational issue. It is a direct drag on emissions, validator t...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "The Autonomous SRE: How TaoNode Guardian Protects Bittensor Validator ROI with a Zero-Trust Kubernetes Operator",
+    "url": "https://dev.to/claudio_botelho_bdc0a8dea/the-autonomous-sre-how-taonode-guardian-protects-bittensor-validator-roi-with-a-zero-trust-43dh",
+    "date": "2026-04-07T23:22:17.000Z",
+    "source": "Dev.to Cloud",
+    "type": "article",
+    "summary": "A control-loop architecture for validator resilience, in-memory key security, and predictive telemetry designed to reduce operational risk before it reaches the scoring window.\nbeclaud.io Engineering - Cloud Architecture Series\nFor Bittensor validators, infrastructure degradation is not just an oper...",
+    "categories": [
+      "Kubernetes",
+      "Security"
+    ]
+  },
+  {
+    "title": "Course 3 of 3: AIOps ☁️💪",
+    "url": "https://dev.to/lalidevops/course-3-of-3-aiops-2am1",
+    "date": "2026-04-07T23:14:10.000Z",
+    "source": "Dev.to AWS",
+    "type": "article",
+    "summary": "Table of Contents\n\n\n\n\nIntroduction\n\n\nYou Can't Fix What You Can't See\n Monitoring\n Observability\n Monitoring vs Observability\nObservability + AIOps = Smarter IT Operations\n\n\n\n\nAWS AIOps Tools\n AWS CloudWatch Anomaly Detection\n AWS X-Ray insights\n AWS DevOps Guru\nBetter Dev Experience\n Amazon Q Devel...",
+    "categories": [
+      "AWS",
+      "DevOps",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "2026 HIPAA Security Rule Changes: What Hospital IT Teams Need to Implement Now",
+    "url": "https://dev.to/joegellatly/2026-hipaa-security-rule-changes-what-hospital-it-teams-need-to-implement-now-cf9",
+    "date": "2026-04-07T23:11:18.000Z",
+    "source": "Dev.to Cloud",
+    "type": "article",
+    "summary": "The biggest overhaul to the HIPAA Security Rule since its inception is here. If you work in hospital IT, health system infrastructure, or healthcare security engineering, these changes directly affect your architecture decisions and implementation timelines.\nHHS finalized major updates to 45 CFR Par...",
+    "categories": [
+      "Security"
+    ]
+  },
+  {
+    "title": "Course 2 of 3: CI/CD for Generative AI Applications ⚒️",
+    "url": "https://dev.to/lalidevops/course-2-of-3-cicd-for-generative-ai-applications-3i6a",
+    "date": "2026-04-07T23:06:07.000Z",
+    "source": "Dev.to AWS",
+    "type": "article",
+    "summary": "Table of Contents\n\n\n\n\nIntroduction\n\n\nIntro to DevOps\n\n\nInfrastructure As Code (IaC) in DevOps\n The Hidden Cost of Manual Processes\n IaC Benefits\n AWS IaC Tools Overview\nCode, Build And Test Phases\n Code Phase\n Build Phase\n Test Phase\nAI Capabilities in DevOps Workflows\n\n\n\nTesting GenAI Apps\n\n\n\nTests...",
+    "categories": [
+      "AWS",
+      "DevOps",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Course 1 of 3: Upgrading Apps with Gen AI 🤖",
+    "url": "https://dev.to/lalidevops/course-1-of-3-upgrading-apps-with-gen-ai-1ik",
+    "date": "2026-04-07T22:45:55.000Z",
+    "source": "Dev.to AWS",
+    "type": "article",
+    "summary": "Table of Contents\n\n\n\n\nIntroduction\n\n\nUpgrading a TravelGuide App with Generative AI\n\n\nSome Basic Concepts Before We Proceed (Skip If You Want)\n\n\nAmazon Bedrock: The Problems It Actually Solves\n\n\nCustom Knowledge Bases And Model Customization in Amazon Bedrock\n\n\nHands On Lab: Creating a Knowledge Bas...",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Got my AWS Cloud Practitioner Certification - CLF-C02 ☁️",
+    "url": "https://dev.to/lalidevops/got-my-aws-cloud-practitioner-certification-clf-c02-13fc",
+    "date": "2026-04-07T22:30:10.000Z",
+    "source": "Dev.to Cloud",
+    "type": "article",
+    "summary": "Table of Contents\n\n\n\n\nIntroduction\n\n\nMotivation and Background\n\n\nExam Preparation Steps\n\n\n\n\n* Stephane Maarek's Ultimate AWS Certified Cloud Practitioner Course\n\n* AWS Cloud Practitioner Essentials Course\n\n* AWS Skill Builder Individual Plan\n\n* Official Practice Exam + Neal Davis's Practice Exams\n\nS...",
+    "categories": [
+      "AWS"
+    ]
+  },
+  {
+    "title": "Goodbye localhost: why Quarkus + Vanilla JS + AWS Lambda + DynamoDB Is the Fastest Path from Idea to Production",
+    "url": "https://dev.to/vsenger/why-quarkus-vanilla-js-aws-lambda-dynamodb-is-the-fastest-path-from-idea-to-production-3nlc",
+    "date": "2026-04-07T22:29:46.000Z",
+    "source": "Dev.to AWS",
+    "type": "article",
+    "summary": "AI-assisted development has changed everything. You describe what you want, an AI builds it, and in a couple of hours you have a working app on your laptop. I built re:Money — a full financial tracking app with dashboards, pivot tables, CSV import, and a chat interface — using Kiro, and it was genui...",
+    "categories": [
+      "AWS",
+      "Serverless",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "My AWS Cloud Resume Challenge ✨👩🏽‍💻",
+    "url": "https://dev.to/lalidevops/my-aws-cloud-resume-challenge-3h0e",
+    "date": "2026-04-07T22:20:43.000Z",
+    "source": "Dev.to AWS",
+    "type": "article",
+    "summary": "Table of Contents\n\n\n\n\nIntroduction 🩵\n\n\nMy Architecture diagram 👩‍🎨\n\n\nStep 1: Certification ☁️\n\n\nStep 2: Convert my resume into HTML 👷🏽‍♀️\n\n\nStep 3: Add minimal styles with CSS 🪄\n\n\nStep 4: Deploy my static website to S3 🪣\n\n\nStep 5: Add Security with HTTPS 🔐\n\n\nStep 6: DNS 👈\n\n\nStep 7: Javascri...",
+    "categories": [
+      "AWS",
+      "AI/ML Cloud",
+      "Security"
+    ]
+  },
+  {
+    "title": "✨ IaC: Deploying a Node Secrets Viewer with Terraform ✨👩🏽‍💻",
+    "url": "https://dev.to/lalidevops/iac-deploying-a-node-secrets-viewer-with-terraform-3h32",
+    "date": "2026-04-07T22:14:12.000Z",
+    "source": "Dev.to Cloud",
+    "type": "article",
+    "summary": "Introduction\n\n\nLearn how I built a secure cloud application by integrating Node.js with AWS Secrets Manager and automating the infrastructure deployment using Terraform. This project demonstrates modern cloud development practices and security implementation.\nProject Overview\n\n\nThe Challenge\n\n\nSolut...",
+    "categories": [
+      "AWS",
+      "DevOps",
+      "Security"
+    ]
+  },
+  {
+    "title": "AWS ECR in 2026: Pull, Inspect, Scan & Automate Docker Images: Complete Guide",
+    "url": "https://dev.to/pooyagolchian/aws-ecr-in-2026-pull-inspect-scan-automate-docker-images-complete-guide-4f8c",
+    "date": "2026-04-07T21:57:27.000Z",
+    "source": "Dev.to AWS",
+    "type": "article",
+    "summary": "AWS Elastic Container Registry (ECR) is the default private Docker registry for AWS workloads. Teams interact with it dozens of times a day, but most only know the basics. This guide covers the full workflow: authenticate securely, pull and inspect images, extract filesystem layers without running a...",
+    "categories": [
+      "AWS",
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "How I Processed 335,000 Tokens in One Night for 57 Cents",
+    "url": "https://dev.to/vonb/how-i-processed-335000-tokens-in-one-night-for-57-cents-5bof",
+    "date": "2026-04-07T21:22:45.000Z",
+    "source": "Dev.to Cloud",
+    "type": "article",
+    "summary": "How I Processed 335,000 Tokens in One Night for 57 Cents\n\n\n\n  \n  \n  Renting a Supercomputer by the Hour Changed Everything About How I Think About AI Costs\n\n\nBy Ryan Brubeck | April 2026\nLast week, I hit a wall. The free AI services I use have daily limits (you can only ask so many questions per day...",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Open-source leaders question whether Meta’s Alexandr Wang will truly give away its AI models",
+    "url": "https://thenewstack.io/meta-open-source-models/",
+    "date": "2026-04-07T20:40:07.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "Meta will release a selection of its AI models under an open-source license. The models in question come under the\nThe post Open-source leaders question whether Meta’s Alexandr Wang will truly give away its AI models appeared first on The New Stack.",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Sam Altman promised billions for AI safety. Here’s what OpenAI actually spent.",
+    "url": "https://thenewstack.io/altman-openai-ai-safety/",
+    "date": "2026-04-07T20:04:36.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "On Monday, The New Yorker published the results of an 18-month investigation into Sam Altman’s fluctuating stance on AI safety\nThe post Sam Altman promised billions for AI safety. Here’s what OpenAI actually spent. appeared first on The New Stack.",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Launching S3 Files, making S3 buckets accessible as file systems",
+    "url": "https://aws.amazon.com/blogs/aws/launching-s3-files-making-s3-buckets-accessible-as-file-systems/",
+    "date": "2026-04-07T19:18:32.000Z",
+    "source": "AWS Blog",
+    "type": "article",
+    "summary": "Amazon S3 Files makes S3 buckets accessible as high-performance file systems on AWS compute resources, eliminating the tradeoff between object storage benefits and interactive file capabilities while enabling seamless data sharing with ~1ms latencies.",
+    "categories": [
+      "AWS",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Deploying OpenShift IPI on KVM (Baremetal Simulation with Redfish & Sushy)",
+    "url": "https://dev.to/ashish_nair_d9b10ba4f8126/deploying-openshift-ipi-on-kvm-baremetal-simulation-with-redfish-sushy-2o60",
+    "date": "2026-04-07T19:04:42.000Z",
+    "source": "Dev.to Kubernetes",
+    "type": "article",
+    "summary": "If the article gave you a \"Yet Another Openshift Setup Guide\"(Sorry YAML, I stole some letters) feel, I don't blame you!(This is an indication of how much free time i have, lol!) While this isn't a typical How-To guide (I lied!) ,I'll tell you why this is different - Openshift doesn't support IPI me...",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Amazon S3 Files gives the world’s biggest object store a file system",
+    "url": "https://thenewstack.io/aws-s3-files-filesystem/",
+    "date": "2026-04-07T19:00:00.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "Amazon S3 can now be a file system. On Monday, AWS launched a new S3 feature called S3 Files that\nThe post Amazon S3 Files gives the world’s biggest object store a file system appeared first on The New Stack.",
+    "categories": [
+      "AWS"
+    ]
+  },
+  {
+    "title": "ingress-nginx Is Dead: How I Migrated to Gateway API Before It Became a Liability",
+    "url": "https://dev.to/mateenali66/ingress-nginx-is-dead-how-i-migrated-to-gateway-api-before-it-became-a-liability-2815",
+    "date": "2026-04-07T18:15:05.000Z",
+    "source": "Dev.to Kubernetes",
+    "type": "article",
+    "summary": "ingress-nginx was archived on March 24, 2026 after a string of critical CVEs including a 9.8 CVSS unauthenticated RCE. Gateway API v1.4 is the CNCF-graduated replacement. I used ingress2gateway 1.0 to convert 40+ Ingress resources to HTTPRoutes, validated the output, and cut over with zero downtime....",
+    "categories": []
+  },
+  {
+    "title": "Bridging the DevOps Knowledge Gap: Practical Strategies for Gaining Real-World Experience",
+    "url": "https://dev.to/maricode/bridging-the-devops-knowledge-gap-practical-strategies-for-gaining-real-world-experience-7b3",
+    "date": "2026-04-07T18:03:23.000Z",
+    "source": "Dev.to Kubernetes",
+    "type": "article",
+    "summary": "Introduction: The DevOps Experience Gap\n\n\nThe journey from theoretical DevOps knowledge to practical mastery is fraught with challenges that tutorials and guides rarely address. Consider the learner’s plea: “I want to get better by actually working on real setups and issues.” This sentiment undersco...",
+    "categories": [
+      "DevOps",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Anthropic’s Claude Mythos is now available, but not for you",
+    "url": "https://thenewstack.io/anthropic-claude-mythos-cybersecurity/",
+    "date": "2026-04-07T18:00:00.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "In late March, a misconfiguration in Anthropic’s content management system revealed that the company was working on Claude Mythos, a new\nThe post Anthropic’s Claude Mythos is now available, but not for you appeared first on The New Stack.",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Claude Mythos Preview: Available in private preview on Vertex AI",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/claude-mythos-preview-on-vertex-ai/",
+    "date": "2026-04-07T18:00:00.000Z",
+    "source": "Google Cloud Blog",
+    "type": "article",
+    "summary": "Claude Mythos Preview, Anthropic’s newest and most powerful model, is now available in Private Preview to a select group of Google Cloud customers, as part of Project Glasswing. \nThe availability of Claude Mythos Preview on Vertex AI underscores our commitment to offer our customers access to models...",
+    "categories": [
+      "GCP",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Amazon EKS Auto Mode wants to end Kubernetes toil — one node at a time",
+    "url": "https://thenewstack.io/eks-auto-mode-kubernetes/",
+    "date": "2026-04-07T17:55:49.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "For this edition of The New Stack Makers, we sit down with Alex Kestner, principal product manager at Amazon Elastic\nThe post Amazon EKS Auto Mode wants to end Kubernetes toil — one node at a time appeared first on The New Stack.",
+    "categories": [
+      "AWS",
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "See beyond the IP and secure URLs with Google Cloud NGFW",
+    "url": "https://cloud.google.com/blog/products/identity-security/see-beyond-the-ip-and-secure-urls-with-google-cloud-ngfw/",
+    "date": "2026-04-07T17:30:00.000Z",
+    "source": "Google Cloud Blog",
+    "type": "article",
+    "summary": "In a cloud-first world, traditional IP-based defenses are no longer enough to protect your perimeter. As services migrate to shared infrastructure and content delivery networks, relying on static IP addresses and FQDNs can create security gaps.\nBecause single IP addresses can host multiple services,...",
+    "categories": [
+      "GCP",
+      "Security"
+    ]
+  },
+  {
+    "title": "Ultimate prompting guide for Lyria 3 models",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-lyria-3-pro/",
+    "date": "2026-04-07T16:00:00.000Z",
+    "source": "Google Cloud Blog",
+    "type": "article",
+    "summary": "Lyria 3, Google's family of music generation models, is designed to give you granular control over vocals, instrumentation, and arrangement. So we  spent weeks testing against every musical genre and use case we could imagine.\nWe put together this guide to share exactly what we learned and how you c...",
+    "categories": [
+      "AWS",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Under one roof: Rightmove reinvents property search with unified data",
+    "url": "https://cloud.google.com/blog/products/data-analytics/how-unified-data-is-helping-rightmove-reinvent-property-search/",
+    "date": "2026-04-07T16:00:00.000Z",
+    "source": "Google Cloud Blog",
+    "type": "article",
+    "summary": "At Rightmove, we want to make home moving easier for everyone, from house hunters and homeowners to estate agents and brokers. Behind every search, listing, and connection on our platform lies a complex network of users, partners, and properties — and we’ve built our data and AI strategy to serve al...",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Build music generation into your apps with Lyria 3 models on Vertex AI",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/lyria-3-and-lyria-3-pro-on-vertex-ai/",
+    "date": "2026-04-07T16:00:00.000Z",
+    "source": "Google Cloud Blog",
+    "type": "article",
+    "summary": "What’s new: Lyria 3, Google's family of music generation models, is available on Vertex AI in public preview. With Lyria 3 models, you can generate high-quality and high-fidelity stereo audio from text prompts and from images with a vocal support. \nTo meet your diverse needs, we offer two distinct m...",
+    "categories": [
+      "GCP",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "True enterprise sovereignty is more approachable than ever, thanks to K8s-powered cloud-neutral PostgreSQL",
+    "url": "https://thenewstack.io/sovereign-postgresql-kubernetes-portability/",
+    "date": "2026-04-07T15:31:24.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "For years, the debate around digital sovereignty focused on infrastructure. Now the spotlight is shifting to a far more valuable\nThe post True enterprise sovereignty is more approachable than ever, thanks to K8s-powered cloud-neutral PostgreSQL appeared first on The New Stack.",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "Why I Broke Kubernetes Cluster 35 Times? I did it So You Don't Have To",
+    "url": "https://dev.to/vellanki/why-i-broke-kubernetes-cluster-35-times-i-did-it-so-you-dont-have-to-57cb",
+    "date": "2026-04-07T14:51:21.000Z",
+    "source": "Dev.to Kubernetes",
+    "type": "article",
+    "summary": "The Problem With Learning Kubernetes\n\n\nEveryone tells you to \"learn Kubernetes\"\nSo you read the docs. You watch YouTube. You follow a tutorial that deploys nginx. You feel great.\nAfter a cheerful weekend, you logged in Monday morning. A pod is stuck in CrashLoopBackOff. You stare at the terminal. Yo...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "Model Flop Utilization is the metric Aria Networks says will define the AI infrastructure era",
+    "url": "https://thenewstack.io/aria-networks-ai-network/",
+    "date": "2026-04-07T13:00:00.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "As the global race to provide AI infrastructure services accelerates, Aria Networks claims it has engineered a “fundamentally different approach”\nThe post Model Flop Utilization is the metric Aria Networks says will define the AI infrastructure era appeared first on The New Stack.",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Anthropic’s harness shakeup “just fragments workflows,” developers warn",
+    "url": "https://thenewstack.io/anthropic-claude-harness-restrictions/",
+    "date": "2026-04-06T21:39:44.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "If AI usage can be said to be in a period of embryonic enlightenment, developer licensing and pricing structures for\nThe post Anthropic’s harness shakeup “just fragments workflows,” developers warn appeared first on The New Stack.",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "MCP servers turn Claude into a reasoning engine for your data",
+    "url": "https://thenewstack.io/build-mcp-server-tutorial/",
+    "date": "2026-04-06T21:01:55.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "Claude knows virtually everything that’s ever been publicly available on the internet by default. But it knows absolutely nothing about\nThe post MCP servers turn Claude into a reasoning engine for your data appeared first on The New Stack.",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "AWS Weekly Roundup: AWS DevOps Agent & Security Agent GA, Product Lifecycle updates, and more (April 6, 2026)",
+    "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-aws-devops-agent-security-agent-ga-product-lifecycle-updates-and-more-april-6-2026/",
+    "date": "2026-04-06T16:51:00.000Z",
+    "source": "AWS Blog",
+    "type": "article",
+    "summary": "Last week, I visited AWS Hong Kong User Group with my team. Hong Kong has a small but strong community, and their energy and passion are high. They recently started a new AI user group, and we hope more people will join. I was able to strengthen my bond with the community through great food […]",
+    "categories": [
+      "AWS",
+      "DevOps",
+      "AI/ML Cloud",
+      "Security"
+    ]
+  },
+  {
+    "title": "MCP maintainers from Anthropic, AWS, Microsoft, and OpenAI lay out enterprise security roadmap at Dev Summit",
+    "url": "https://thenewstack.io/mcp-maintainers-enterprise-roadmap/",
+    "date": "2026-04-06T16:25:05.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "In a roundtable panel at the MCP Dev Summit last week in New York, Model Context Protocol (MCP) maintainers from\nThe post MCP maintainers from Anthropic, AWS, Microsoft, and OpenAI lay out enterprise security roadmap at Dev Summit appeared first on The New Stack.",
+    "categories": [
+      "AWS",
+      "AI/ML Cloud",
+      "Security"
+    ]
+  },
+  {
+    "title": "Is observability still an operations problem at your organization?",
+    "url": "https://thenewstack.io/is-observability-still-an-operations-problem-at-your-organization/",
+    "date": "2026-04-06T16:05:31.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "Find out how putting runtime telemetry directly in the hands of developers can help your team debug faster, reduce escalations,\nThe post Is observability still an operations problem at your organization? appeared first on The New Stack.",
+    "categories": []
+  },
+  {
+    "title": "AI infrastructure efficiency: Ironwood TPUs deliver 3.7x carbon efficiency gains",
+    "url": "https://cloud.google.com/blog/topics/systems/ironwood-tpus-deliver-37x-carbon-efficiency-gains/",
+    "date": "2026-04-06T16:00:00.000Z",
+    "source": "Google Cloud Blog",
+    "type": "article",
+    "summary": "At Google, we are committed to being transparent about the environmental impact of our AI infrastructure, publishing metrics on the lifetime emissions of our chips — from manufacturing to powering these chips in the data center. Today, we are updating these metrics for our seventh-generation TPU, Ir...",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "How a leading consumer insight brand uses Dataproc to hyper-personalise faster",
+    "url": "https://cloud.google.com/blog/topics/retail/how-a-leading-consumer-insight-brand-uses-dataproc-to-hyper-personalise-faster/",
+    "date": "2026-04-06T16:00:00.000Z",
+    "source": "Google Cloud Blog",
+    "type": "article",
+    "summary": "At RVU, we have a clear and vital mission: empower people, transform industries. \nFor our market-leading home management and switching brands — Confused.com, Uswitch, Tempcover, Money.co.uk, and Mojo Mortgages — transparency and accurate information are everything. Today’s consumer expects more than...",
+    "categories": []
+  },
+  {
+    "title": "Introducing Looker self-service Explores for faster ad-hoc analysis",
+    "url": "https://cloud.google.com/blog/products/business-intelligence/looker-self-service-explores/",
+    "date": "2026-04-06T16:00:00.000Z",
+    "source": "Google Cloud Blog",
+    "type": "article",
+    "summary": "By design, Looker is the enterprise semantic platform which ensures that every data set meets a high standard of accuracy by acting as a single source of truth and providing long-term consistency of your metrics. Today, we are introducing a complement to this governed framework: self-service Explore...",
+    "categories": []
+  },
+  {
+    "title": "Conversational Analytics now available for Looker Embedded environments",
+    "url": "https://cloud.google.com/blog/products/business-intelligence/looker-embedded-adds-conversational-analytics/",
+    "date": "2026-04-06T16:00:00.000Z",
+    "source": "Google Cloud Blog",
+    "type": "article",
+    "summary": "Looker Embedded analytics are at the heart of many next-generation data products, enabling monetization with live metrics and customizable user experiences. In the AI era, users expect apps to be highly interactive and conversational, and for data to be contextual, accessible and intuitive. Today, w...",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Cursor’s $2 billion bet: The IDE is now a fallback, not the default",
+    "url": "https://thenewstack.io/cursor-3-demotes-ide/",
+    "date": "2026-04-05T17:29:19.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "Last week, the AI code editor with the fastest revenue growth in the category shipped a product that is not\nThe post Cursor’s $2 billion bet: The IDE is now a fallback, not the default appeared first on The New Stack.",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "SUSE Rancher and Vultr want to break AI infrastructure free from the hyperscalers",
+    "url": "https://thenewstack.io/vultr-suse-rancher-ai/",
+    "date": "2026-04-04T13:00:00.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "Organizations looking to scale their AI workloads and infrastructure on Kubernetes were largely limited to expensive hyperscaler options. As DevOps\nThe post SUSE Rancher and Vultr want to break AI infrastructure free from the hyperscalers appeared first on The New Stack.",
+    "categories": [
+      "Kubernetes",
+      "DevOps",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Amazon Bedrock Guardrails supports cross-account safeguards with centralized control and management",
+    "url": "https://aws.amazon.com/blogs/aws/amazon-bedrock-guardrails-supports-cross-account-safeguards-with-centralized-control-and-management/",
+    "date": "2026-04-03T20:36:40.000Z",
+    "source": "AWS Blog",
+    "type": "article",
+    "summary": "Organizational safeguards are now generally available in Amazon Bedrock Guardrails, enabling centralized enforcement and management of safety controls across multiple AWS accounts within an AWS Organization.",
+    "categories": [
+      "AWS",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Vultr says its Nvidia-powered AI infrastructure costs 50% to 90% less than hyperscalers",
+    "url": "https://thenewstack.io/vultr-nvidia-ai-infrastructure/",
+    "date": "2026-04-03T19:08:12.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "Vultr is using Nvidia GPUs and AI agents like OpenClaw to automate infrastructure setup for developers — and says the\nThe post Vultr says its Nvidia-powered AI infrastructure costs 50% to 90% less than hyperscalers appeared first on The New Stack.",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Envoy: A future-ready foundation for agentic AI networking",
+    "url": "https://cloud.google.com/blog/products/networking/the-case-for-envoy-networking-in-the-agentic-ai-era/",
+    "date": "2026-04-03T16:00:00.000Z",
+    "source": "Google Cloud Blog",
+    "type": "article",
+    "summary": "In today's agentic AI environments, the network has a new set of responsibilities.\nIn a traditional application stack, the network mainly moves requests between services. But as discussed in a recent white paper, Cloud Infrastructure in the Agent-Native Era, in an agentic system the network sits in ...",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Introducing Veo 3.1 Lite and a new Veo upscaling capability on Vertex AI",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/veo-3-1-lite-and-a-new-veo-upscaling-capability-on-vertex-ai/",
+    "date": "2026-04-03T16:00:00.000Z",
+    "source": "Google Cloud Blog",
+    "type": "article",
+    "summary": "We are introducing Veo 3.1 Lite, Google's most cost-effective video model on Vertex AI. \nAlongside this new model, we are also launching a new, standalone Veo upscaling capability on Vertex AI to help you enhance your existing video assets.\nChoosing the right Veo model for your workload\nWhen integra...",
+    "categories": [
+      "GCP",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "What’s new with Google Cloud",
+    "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+    "date": "2026-04-03T16:00:00.000Z",
+    "source": "Google Cloud Blog",
+    "type": "article",
+    "summary": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. \n\nTip: Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blo...",
+    "categories": [
+      "GCP"
+    ]
+  },
+  {
+    "title": "“I started to lose my ability to code”: Developers grapple with the real cost of AI programming tools",
+    "url": "https://thenewstack.io/ai-coding-tools-reckoning/",
+    "date": "2026-04-03T14:01:11.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "Maybe it started in February, when programmer and entrepreneur Paul Ford, 51, wrote a guest essay for The New York\nThe post “I started to lose my ability to code”: Developers grapple with the real cost of AI programming tools appeared first on The New Stack.",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Digital Experience Monitoring belongs in the modern developer workflow",
+    "url": "https://thenewstack.io/digital-experience-monitoring-workflow/",
+    "date": "2026-04-03T14:00:00.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "The frontend is where the user experience happens. More logic runs in the browser. More state lives on the client.\nThe post Digital Experience Monitoring belongs in the modern developer workflow appeared first on The New Stack.",
+    "categories": []
+  },
+  {
+    "title": "The hidden reason your AI assistant feels so sluggish",
+    "url": "https://thenewstack.io/why-ai-feels-sluggish/",
+    "date": "2026-04-03T13:00:00.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "AI workloads are exposing a mismatch in how most teams have built their data platforms. You see it whether you\nThe post The hidden reason your AI assistant feels so sluggish appeared first on The New Stack.",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "The laptop return that broke a RAG pipeline",
+    "url": "https://thenewstack.io/rag-pipeline-hybrid-search/",
+    "date": "2026-04-03T11:00:00.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "And how to fix it with hybrid search A few months ago, one of our users filed a bug report\nThe post The laptop return that broke a RAG pipeline appeared first on The New Stack.",
+    "categories": []
+  },
+  {
+    "title": "Anthropic’s rough week: leaked models, exposed source code, and a botched GitHub takedown",
+    "url": "https://thenewstack.io/anthropic-claude-code-leak/",
+    "date": "2026-04-02T19:59:40.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "Anthropic’s had a rough streak of luck lately.  Last week, Fortune reported on an accidental leak of the AI company’s development of\nThe post Anthropic’s rough week: leaked models, exposed source code, and a botched GitHub takedown appeared first on The New Stack.",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Microsoft execs warn agentic AI is hollowing out the junior developer pipeline",
+    "url": "https://thenewstack.io/agentic-ai-junior-developer-crisis/",
+    "date": "2026-04-02T18:52:12.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "Two of Microsoft’s most prominent developers have some words for organizations overly celebrating agentic AI’s productivity gains: You are hollowing\nThe post Microsoft execs warn agentic AI is hollowing out the junior developer pipeline appeared first on The New Stack.",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Why pgEdge thinks MCP (not an API) is the right way for AI agents to talk to databases",
+    "url": "https://thenewstack.io/pgedge-mcp-postgres-agents/",
+    "date": "2026-04-02T18:30:21.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "The Postgres open-source object-relational database system can trace its history back to some three decades, but it’s no artifact. Its\nThe post Why pgEdge thinks MCP (not an API) is the right way for AI agents to talk to databases appeared first on The New Stack.",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "The TeamPCP attacks are a warning: Your CI/CD pipeline is the new front line",
+    "url": "https://thenewstack.io/cicd-pipeline-front-line/",
+    "date": "2026-04-02T16:00:00.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "We built the modern software supply chain on a flawed assumption: that the systems and dependencies we rely on are\nThe post The TeamPCP attacks are a warning: Your CI/CD pipeline is the new front line appeared first on The New Stack.",
+    "categories": [
+      "DevOps",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Introducing Gemma 4 on Google Cloud: Our most capable open models yet",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemma-4-available-on-google-cloud/",
+    "date": "2026-04-02T16:00:00.000Z",
+    "source": "Google Cloud Blog",
+    "type": "article",
+    "summary": "Today, we are releasing Gemma 4 on Google Cloud.\nWhat’s new: It is, byte for byte, the most capable family of open models. Built from the same research as Gemini 3 and released under a commercially permissive Apache 2.0 license, these models move beyond chat. With context windows up to 256K, native ...",
+    "categories": [
+      "GCP"
+    ]
+  },
+  {
+    "title": "How Honeylove boosts product quality and service efficiency with BigQuery",
+    "url": "https://cloud.google.com/blog/products/data-analytics/how-honeylove-boosts-product-quality-and-service-efficiency-with-bigquery/",
+    "date": "2026-04-02T16:00:00.000Z",
+    "source": "Google Cloud Blog",
+    "type": "article",
+    "summary": "Building the perfect bra takes thousands of data points.\nThat’s why Honeylove isn’t just another intimates brand. We’re a technology company that happens to make exceptional bras, tops, shapewear, and bodysuits. Technology shapes everything we do, from how we iterate garments based on customer feedb...",
+    "categories": [
+      "GCP"
+    ]
+  },
+  {
+    "title": "What’s new with Google Data Cloud",
+    "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
+    "date": "2026-04-02T16:00:00.000Z",
+    "source": "Google Cloud Blog",
+    "type": "article",
+    "summary": "March 23 - March 27\nWe showed you how you can scale your reads with Cloud SQL autoscaling read pools. This feature allows you to provision multiple read replicas that are accessible via a single read endpoint and to dynamically adjust your read capability based on real-time application needs. \nOur c...",
+    "categories": []
+  },
+  {
+    "title": "Why coding agents will break your CI/CD pipeline (and how to fix it)",
+    "url": "https://thenewstack.io/coding-agents-cicd-fix/",
+    "date": "2026-04-02T15:00:00.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "Every engineering leader I speak with lately is quietly asking the exact same question. The conversation has shifted entirely. We\nThe post Why coding agents will break your CI/CD pipeline (and how to fix it) appeared first on The New Stack.",
+    "categories": [
+      "DevOps"
+    ]
+  },
+  {
+    "title": "Why Broadcom gave Velero to the CNCF Sandbox — and what it means for Kubernetes data protection",
+    "url": "https://thenewstack.io/broadcom-donates-velero-cncf/",
+    "date": "2026-04-02T14:36:51.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "Broadcom has deep roots as one of the leading contributors to CNCF open source as it continues to extend its\nThe post Why Broadcom gave Velero to the CNCF Sandbox — and what it means for Kubernetes data protection appeared first on The New Stack.",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "OpenClaw vs. Hermes Agent: The race to build AI assistants that never forget",
+    "url": "https://thenewstack.io/persistent-ai-agents-compared/",
+    "date": "2026-04-02T14:26:17.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "Every developer who has used an AI coding assistant has experienced the same frustration: You spend an afternoon teaching Claude\nThe post OpenClaw vs. Hermes Agent: The race to build AI assistants that never forget appeared first on The New Stack.",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "There’s a hidden tax on every AI-generated merge request",
+    "url": "https://thenewstack.io/hidden-tax-ai-code/",
+    "date": "2026-04-02T14:00:00.000Z",
+    "source": "TheNewStack",
+    "type": "article",
+    "summary": "AI coding tools haven’t removed bottlenecks. They’ve moved them to the review queue, putting more pressure on senior engineers. This\nThe post There’s a hidden tax on every AI-generated merge request appeared first on The New Stack.",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "vSphere and BRICKSTORM Malware: A Defender's Guide",
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence/vsphere-brickstorm-defender-guide/",
+    "date": "2026-04-02T14:00:00.000Z",
+    "source": "Google Cloud Blog",
+    "type": "article",
+    "summary": "Written by: Stuart Carrera\n\n\nIntroduction \nBuilding on recent BRICKSTORM research from Google Threat Intelligence Group (GTIG), this post explores the evolving threats facing virtualized environments. These operations directly target the VMware vSphere ecosystem, specifically the vCenter Server Appl...",
+    "categories": []
+  },
+  {
+    "title": "Activating Your Data Layer for Production-Ready AI",
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/activating-your-data-layer-for-production-ready-ai/",
+    "date": "2026-04-02T13:18:00.000Z",
+    "source": "Google Cloud Blog",
+    "type": "article",
+    "summary": "When discussing applications and systems using generative AI and the new opportunities they present, one component of the ecosystem is irreplaceable - data. Specifically, the data that companies gather, hold, and use daily. This data serves as the backbone for applications, analytics, knowledge base...",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Announcing managed daemon support for Amazon ECS Managed Instances",
+    "url": "https://aws.amazon.com/blogs/aws/announcing-managed-daemon-support-for-amazon-ecs-managed-instances/",
+    "date": "2026-04-01T23:31:24.000Z",
+    "source": "AWS Blog",
+    "type": "article",
+    "summary": "Amazon ECS Managed Daemons gives platform engineers independent control over monitoring, logging, and tracing agents without application team coordination, ensuring consistent daemon deployment and comprehensive host-level observability at scale.",
+    "categories": []
+  },
+  {
+    "title": "Top Infrastructure and GKE Sessions at Cloud Next '26",
+    "url": "https://cloud.google.com/blog/products/infrastructure/your-guide-to-infrastructure-and-gke-sessions-at-cloud-next26/",
+    "date": "2026-04-01T17:00:00.000Z",
+    "source": "Google Cloud Blog",
+    "type": "article",
+    "summary": "With Cloud Next '26 rapidly approaching, we couldn't be more excited to showcase how Google Cloud empowers organizations to scale smarter, faster, and more efficiently. \nBe sure to anchor your experience by attending the Infrastructure spotlight by Mark Lohmeyer, VP & GM of AI and Computing Infrastr...",
+    "categories": [
+      "GCP",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Run real-time and async inference on the same infrastructure with GKE Inference Gateway",
+    "url": "https://cloud.google.com/blog/products/containers-kubernetes/unifying-real-time-and-async-inference-with-gke-inference-gateway/",
+    "date": "2026-04-01T16:00:00.000Z",
+    "source": "Google Cloud Blog",
+    "type": "article",
+    "summary": "As AI workloads transition from experimental prototypes to production-grade services, the infrastructure supporting them faces a growing utilization gap. Enterprises today typically face a binary choice: build for high-concurrency, low-latency real-time requests, or optimize for high-throughput, \"as...",
+    "categories": [
+      "GCP",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Azure IaaS: Keep critical applications running with built-in resiliency at scale",
+    "url": "https://azure.microsoft.com/en-us/blog/azure-iaas-keep-critical-applications-running-with-built-in-resiliency-at-scale/",
+    "date": "2026-04-01T16:00:00.000Z",
+    "source": "Azure Blog",
+    "type": "article",
+    "summary": "Azure IaaS provides foundational capabilities across compute, storage, and networking to help organizations stay resilient.\nThe post Azure IaaS: Keep critical applications running with built-in resiliency at scale appeared first on Microsoft Azure Blog.",
+    "categories": [
+      "Azure"
+    ]
+  },
+  {
+    "title": "Announcing the AWS Sustainability console: Programmatic access, configurable CSV reports, and Scope 1–3 reporting in one place",
+    "url": "https://aws.amazon.com/blogs/aws/announcing-the-aws-sustainability-console-programmatic-access-configurable-csv-reports-and-scope-1-3-reporting-in-one-place/",
+    "date": "2026-03-31T19:04:00.000Z",
+    "source": "AWS Blog",
+    "type": "article",
+    "summary": "AWS announces the Sustainability console, a new standalone service that consolidates carbon emissions reporting and resources, giving sustainability teams independent access to Scope 1, 2, and 3 emissions data without requiring billing permissions.",
+    "categories": [
+      "AWS",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Spanner's multi-model advantage for the era of agentic AI",
+    "url": "https://cloud.google.com/blog/products/databases/spanners-multi-model-advantage-for-agentic-ai/",
+    "date": "2026-03-31T17:00:00.000Z",
+    "source": "Google Cloud Blog",
+    "type": "article",
+    "summary": "In the age of agentic AI, the role of databases is fundamentally changing. It’s evolving from a passive data repository into an intelligent, active context hub designed to ground generative AI foundation models and a reasoning engine that drives proactive actions. To power sophisticated AI and agent...",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Building sovereign AI at the edge: Microsoft and Armada collaborate to deliver Azure Local on Galleon modular datacenters",
+    "url": "https://azure.microsoft.com/en-us/blog/building-sovereign-ai-at-the-edge-microsoft-and-armada-collaborate-to-deliver-azure-local-on-galleon-modular-datacenters/",
+    "date": "2026-03-31T16:00:00.000Z",
+    "source": "Azure Blog",
+    "type": "article",
+    "summary": "Explore how Microsoft and Armada bring sovereign AI to the edge with Azure Local, enabling secure, resilient workloads in disconnected and regulated environments.\nThe post Building sovereign AI at the edge: Microsoft and Armada collaborate to deliver Azure Local on Galleon modular datacenters appear...",
+    "categories": [
+      "Azure",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Navigating digital sovereignty at the frontier of transformation",
+    "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/2026/03/25/navigating-digital-sovereignty-at-the-frontier-of-transformation/",
+    "date": "2026-03-30T21:27:39.000Z",
+    "source": "Azure Blog",
+    "type": "article",
+    "summary": "Digital sovereignty has become a practical leadership discipline grounded in risk management, continuity planning, and long-term accountability.\nThe post Navigating digital sovereignty at the frontier of transformation appeared first on Microsoft Azure Blog.",
+    "categories": [
+      "Azure"
+    ]
+  },
+  {
+    "title": "AWS Weekly Roundup: AWS AI/ML Scholars program, Agent Plugin for AWS Serverless, and more (March 30, 2026)",
+    "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-aws-ai-ml-scholars-program-agent-plugin-for-aws-serverless-and-more-march-30-2026/",
+    "date": "2026-03-30T16:11:28.000Z",
+    "source": "AWS Blog",
+    "type": "article",
+    "summary": "Last week, what excited me most was the launch of the 2026 AWS AI & ML Scholars program by Swami Sivasubramanian, VP of AWS Agentic AI, to provide free AI education to up to 100,000 learners worldwide. The program has two phases: a Challenge phase where you’ll learn foundational generative AI skills...",
+    "categories": [
+      "AWS",
+      "Serverless",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Microsoft named a Leader in 2026 Gartner® Magic Quadrant™ for Integration Platform as a Service",
+    "url": "https://azure.microsoft.com/en-us/blog/microsoft-named-a-leader-in-2026-gartner-magic-quadrant-for-integration-platform-as-a-service/",
+    "date": "2026-03-30T16:00:00.000Z",
+    "source": "Azure Blog",
+    "type": "article",
+    "summary": "Read why Microsoft was named a Leader for integration services in the 2026 Gartner® Magic Quadrant™ for Integration Platform as a Service.\nThe post Microsoft named a Leader in 2026 Gartner® Magic Quadrant™ for Integration Platform as a Service appeared first on Microsoft Azure Blog.",
+    "categories": [
+      "Azure"
+    ]
+  },
+  {
+    "title": "Kubernetes v1.36 Sneak Peek",
+    "url": "https://kubernetes.io/blog/2026/03/30/kubernetes-v1-36-sneak-peek/",
+    "date": "2026-03-30T00:00:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "Kubernetes v1.36 is coming at the end of April 2026. This release will include removals and deprecations, and it is packed with an impressive number of\nenhancements. Here are some of the features we are most excited about in this cycle!\nPlease note that this information reflects the current state of...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "Customize your AWS Management Console experience with visual settings including account color, region and service visibility",
+    "url": "https://aws.amazon.com/blogs/aws/customize-your-aws-management-console-experience-with-visual-settings-including-account-color-region-and-service-visibility/",
+    "date": "2026-03-26T21:34:19.000Z",
+    "source": "AWS Blog",
+    "type": "article",
+    "summary": "AWS introduces visual customization capability in AWS Management Console that enables selective display of relevant AWS Regions and services for your team members. By hiding unused Regions and services, you can reduce cognitive load and eliminate unnecessary clicks and scrolling, helping you focus b...",
+    "categories": [
+      "AWS"
+    ]
+  },
+  {
+    "title": "Announcing Amazon Aurora PostgreSQL serverless database creation in seconds",
+    "url": "https://aws.amazon.com/blogs/aws/announcing-amazon-aurora-postgresql-serverless-database-creation-in-seconds/",
+    "date": "2026-03-25T20:37:11.000Z",
+    "source": "AWS Blog",
+    "type": "article",
+    "summary": "AWS introduces a new express configuration for Amazon Aurora PostgreSQL, a streamlined database creation experience with preconfigured defaults designed to help you get started in seconds. With Aurora PostgreSQL, start building quickly from the RDS Console or your preferred developer tool—with the a...",
+    "categories": [
+      "AWS",
+      "Serverless",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "AI for nuclear energy: Powering an intelligent, resilient future",
+    "url": "https://www.microsoft.com/en-us/industry/blog/energy-and-resources/2026/03/24/ai-for-nuclear-energy-powering-an-intelligent-resilient-future/",
+    "date": "2026-03-25T15:00:00.000Z",
+    "source": "Azure Blog",
+    "type": "article",
+    "summary": "To break the infrastructure bottleneck and shift the industry from ambition to delivery, Microsoft is announcing an AI for nuclear collaboration with NVIDIA, to provide end-to-end tools that streamline permitting, accelerate design, and optimize operations across the industry.\nThe post AI for nuclea...",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "What’s new with Microsoft in open-source and Kubernetes at KubeCon + CloudNativeCon Europe 2026",
+    "url": "https://opensource.microsoft.com/blog/2026/03/24/whats-new-with-microsoft-in-open-source-and-kubernetes-at-kubecon-cloudnativecon-europe-2026/",
+    "date": "2026-03-24T07:05:00.000Z",
+    "source": "Azure Blog",
+    "type": "article",
+    "summary": "At KubeCon + CloudNativeCon Europe 2026 in Amsterdam, we're making announcements that reflect the goal of bringing the operational maturity of Kubernetes to today's workloads and demands.\nThe post What’s new with Microsoft in open-source and Kubernetes at KubeCon + CloudNativeCon Europe 2026 appeare...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "AWS Weekly Roundup: NVIDIA Nemotron 3 Super on Amazon Bedrock, Nova Forge SDK, Amazon Corretto 26, and more (March 23, 2026)",
+    "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-nvidia-nemotron-3-super-on-amazon-bedrock-nova-forge-sdk-amazon-corretto-26-and-more-march-23-2026/",
+    "date": "2026-03-23T16:40:41.000Z",
+    "source": "AWS Blog",
+    "type": "article",
+    "summary": "Hello! I’m Daniel Abib, and this is my first AWS Weekly Roundup. I’m a Senior Specialist Solutions Architect at AWS, focused on the generative AI and Amazon Bedrock. With over 28 years of experience in solution architecture, software development, and cloud architecture, I help Startups & Enterprises...",
+    "categories": [
+      "AWS",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Announcing Ingress2Gateway 1.0: Your Path to Gateway API",
+    "url": "https://kubernetes.io/blog/2026/03/20/ingress2gateway-1-0-release/",
+    "date": "2026-03-20T19:00:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "With the Ingress-NGINX retirement scheduled for March 2026, the Kubernetes networking landscape is at a turning point.\nFor most organizations, the question isn't whether to migrate to Gateway API, but how to do so safely.\nMigrating from Ingress to Gateway API is a fundamental shift in API design.\nGa...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "Running Agents on Kubernetes with Agent Sandbox",
+    "url": "https://kubernetes.io/blog/2026/03/20/running-agents-on-kubernetes-with-agent-sandbox/",
+    "date": "2026-03-20T18:00:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "The landscape of artificial intelligence is undergoing a massive architectural shift. In the early days of generative AI, interacting with a model was often treated as a transient, stateless function call: a request that spun up, executed for perhaps 50 milliseconds, and terminated.\nToday, the world...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "20 years in the AWS Cloud – how time flies!",
+    "url": "https://aws.amazon.com/blogs/aws/20-years-in-the-aws-cloud-how-time-flies/",
+    "date": "2026-03-19T13:35:54.000Z",
+    "source": "AWS Blog",
+    "type": "article",
+    "summary": "Celebrating twenty years of innovation in ML and AI technology at AWS. Countless developers—myself included—have embraced cloud computing and actively used its capabilities to accomplish what was previously impossible.",
+    "categories": [
+      "AWS",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Securing Production Debugging in Kubernetes",
+    "url": "https://kubernetes.io/blog/2026/03/18/securing-production-debugging-in-kubernetes/",
+    "date": "2026-03-18T18:00:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "During production debugging, the fastest route is often broad access such as cluster-admin (a ClusterRole that grants administrator-level access), shared bastions/jump boxes, or long-lived SSH keys. It works in the moment, but it comes with two common problems: auditing becomes difficult, and tempor...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "Our First 2026 AWS Heroes Cohort Is Here!",
+    "url": "https://aws.amazon.com/blogs/aws/our-first-2026-heroes-cohort-is-here/",
+    "date": "2026-03-18T16:26:15.000Z",
+    "source": "AWS Blog",
+    "type": "article",
+    "summary": "We’re thrilled to celebrate three exceptional developer community leaders as AWS Heroes. These individuals represent the heart of what makes the AWS community so vibrant. In addition to sharing technical knowledge, they build connections, forge genuine human relationships, and create pathways for ot...",
+    "categories": [
+      "AWS"
+    ]
+  },
+  {
+    "title": "Advancing agentic AI with Microsoft databases across a unified data estate",
+    "url": "https://www.microsoft.com/en-us/sql-server/blog/2026/03/18/advancing-agentic-ai-with-microsoft-databases-across-a-unified-data-estate/",
+    "date": "2026-03-18T12:50:00.000Z",
+    "source": "Azure Blog",
+    "type": "article",
+    "summary": "Built on a consistent Microsoft SQL foundation from on premises to the cloud, Azure SQL brings AI capabilities directly into your database experience.\nThe post Advancing agentic AI with Microsoft databases across a unified data estate appeared first on Microsoft Azure Blog.",
+    "categories": [
+      "Azure",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "FabCon and SQLCon 2026: Unifying databases and Fabric on a single data platform",
+    "url": "https://azure.microsoft.com/en-us/blog/fabcon-and-sqlcon-2026-unifying-databases-and-fabric-on-a-single-data-platform/",
+    "date": "2026-03-18T12:45:00.000Z",
+    "source": "Azure Blog",
+    "type": "article",
+    "summary": "We're bring attendees together to share real experiences and solve challenges side-by-side. Only together can we move into meaningful results.\nThe post FabCon and SQLCon 2026: Unifying databases and Fabric on a single data platform appeared first on Microsoft Azure Blog.",
+    "categories": [
+      "Azure"
+    ]
+  },
+  {
+    "title": "The Invisible Rewrite: Modernizing the Kubernetes Image Promoter",
+    "url": "https://kubernetes.io/blog/2026/03/17/image-promoter-rewrite/",
+    "date": "2026-03-17T00:00:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "Every container image you pull from registry.k8s.io got there through\nkpromo, the Kubernetes image\npromoter. It copies images from staging registries to\nproduction, signs them with cosign, replicates\nsignatures across more than 20 regional mirrors, and generates\nSLSA provenance attestations. If this...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Microsoft at NVIDIA GTC: New solutions for Microsoft Foundry, Azure AI infrastructure and Physical AI",
+    "url": "https://blogs.microsoft.com/blog/2026/03/16/microsoft-at-nvidia-gtc-new-solutions-for-microsoft-foundry-azure-ai-infrastructure-and-physical-ai/",
+    "date": "2026-03-16T21:21:14.000Z",
+    "source": "Azure Blog",
+    "type": "article",
+    "summary": "Microsoft combines accelerated computing with cloud scale engineering to bring advanced AI capabilities to our customers. For years, we’ve worked with NVIDIA to integrate hardware, software and infrastructure to power many of today’s most important AI breakthroughs.\nThe post Microsoft at NVIDIA GTC:...",
+    "categories": [
+      "Azure",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "From legacy to leadership: How PostgreSQL on Azure powers enterprise agility and innovation",
+    "url": "https://azure.microsoft.com/en-us/blog/from-legacy-to-leadership-how-postgresql-on-azure-powers-enterprise-agility-and-innovation/",
+    "date": "2026-03-16T17:00:00.000Z",
+    "source": "Azure Blog",
+    "type": "article",
+    "summary": "Our mission is to make PostgreSQL the most performant, scalable, and enterprise-ready open database platform available. With Azure Database for PostgreSQL and the newly introduced Azure HorizonDB, we’re delivering on that vision.\nThe post From legacy to leadership: How PostgreSQL on Azure powers ent...",
+    "categories": [
+      "Azure",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "AWS Weekly Roundup: Amazon S3 turns 20, Amazon Route 53 Global Resolver general availability, and more (March 16, 2026)",
+    "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-amazon-s3-turns-20-amazon-route-53-global-resolver-general-availability-and-more-march-16-2026/",
+    "date": "2026-03-16T16:02:17.000Z",
+    "source": "AWS Blog",
+    "type": "article",
+    "summary": "Twenty years ago this past week, Amazon S3 launched publicly on March 14, 2006. While Amazon Simple Storage Service is often considered the foundational storage service that defined cloud infrastructure, what began as a simple object storage service has grown into something far larger in scope and s...",
+    "categories": [
+      "AWS",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Twenty years of Amazon S3 and building what’s next",
+    "url": "https://aws.amazon.com/blogs/aws/twenty-years-of-amazon-s3-and-building-whats-next/",
+    "date": "2026-03-13T12:58:39.000Z",
+    "source": "AWS Blog",
+    "type": "article",
+    "summary": "Some reflections on 20 years of innovations in Amazon S3 including S3 Tables, S3 Vectors and S3 Metadata.",
+    "categories": [
+      "AWS"
+    ]
+  },
+  {
+    "title": "Introducing account regional namespaces for Amazon S3 general purpose buckets",
+    "url": "https://aws.amazon.com/blogs/aws/introducing-account-regional-namespaces-for-amazon-s3-general-purpose-buckets/",
+    "date": "2026-03-12T21:18:55.000Z",
+    "source": "AWS Blog",
+    "type": "article",
+    "summary": "AWS launches a new feature of Amazon S3 that lets you create general purpose buckets in your own account regional namespace simplifying bucket creation and management as your data storage needs grow in size and scope.",
+    "categories": [
+      "AWS"
+    ]
+  },
+  {
+    "title": "Announcing the AI Gateway Working Group",
+    "url": "https://kubernetes.io/blog/2026/03/09/announcing-ai-gateway-wg/",
+    "date": "2026-03-09T18:00:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "The community around Kubernetes includes a number of Special Interest Groups (SIGs) and Working Groups (WGs) facilitating discussions on important topics between interested contributors. Today, we're excited to announce the formation of the AI Gateway Working Group, a new initiative focused on devel...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "AWS Weekly Roundup: Amazon Connect Health, Bedrock AgentCore Policy, GameDay Europe, and more (March 9, 2026)",
+    "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-amazon-connect-health-bedrock-agentcore-policy-gameday-europe-and-more-march-9-2026/",
+    "date": "2026-03-09T16:15:35.000Z",
+    "source": "AWS Blog",
+    "type": "article",
+    "summary": "Fiti AWS Student Community Kenya! Last week was an incredible whirlwind: a round of meetups, hands-on workshops, and career discussions across Kenya that culminated with the AWS Student Community Day at Meru University of Science and Technology, with keynotes from my colleagues Veliswa and Tiffany, ...",
+    "categories": [
+      "AWS"
+    ]
+  },
+  {
+    "title": "Introducing OpenClaw on Amazon Lightsail to run your autonomous private AI agents",
+    "url": "https://aws.amazon.com/blogs/aws/introducing-openclaw-on-amazon-lightsail-to-run-your-autonomous-private-ai-agents/",
+    "date": "2026-03-04T20:04:16.000Z",
+    "source": "AWS Blog",
+    "type": "article",
+    "summary": "AWS launches OpenClaw on Amazon Lightsail to run OpenClaw instance, pairing your browser, enabling AI capabilities, and optionally connecting messaging channels. Your Lightsail OpenClaw instance is pre-configured with Amazon Bedrock for starting with your AI assistant immediately — no additional con...",
+    "categories": [
+      "AWS",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "AWS Weekly Roundup: OpenAI partnership, AWS Elemental Inference, Strands Labs, and more (March 2, 2026)",
+    "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-openai-partnership-aws-elemental-inference-strands-labs-and-more-march-2-2026/",
+    "date": "2026-03-02T19:05:12.000Z",
+    "source": "AWS Blog",
+    "type": "article",
+    "summary": "This past week, I’ve been deep in the trenches helping customers transform their businesses through AI-DLC (AI-Driven Lifecycle) workshops. Throughout 2026, I’ve had the privilege of facilitating these sessions for numerous customers, guiding them through a structured framework that helps organizati...",
+    "categories": [
+      "AWS",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Before You Migrate: Five Surprising Ingress-NGINX Behaviors You Need to Know",
+    "url": "https://kubernetes.io/blog/2026/02/27/ingress-nginx-before-you-migrate/",
+    "date": "2026-02-27T15:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "As announced November 2025, Kubernetes will retire Ingress-NGINX in March 2026.\nDespite its widespread usage, Ingress-NGINX is full of surprising defaults and side effects that are probably present in your cluster today.\nThis blog highlights these behaviors so that you can migrate away safely and ma...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "AWS Security Hub Extended offers full-stack enterprise security with curated partner solutions",
+    "url": "https://aws.amazon.com/blogs/aws/aws-security-hub-extended-offers-full-stack-enterprise-security-with-curated-partner-solutions/",
+    "date": "2026-02-26T18:52:06.000Z",
+    "source": "AWS Blog",
+    "type": "article",
+    "summary": "AWS announces the general availability of AWS Security Hub Extended, a unified, full-stack enterprise security solution. It brings together AWS detection services and curated partner solutions through a single, simplified experience.",
+    "categories": [
+      "AWS",
+      "AI/ML Cloud",
+      "Security"
+    ]
+  },
+  {
+    "title": "Transform live video for mobile audiences with AWS Elemental Inference",
+    "url": "https://aws.amazon.com/blogs/aws/transform-live-video-for-mobile-audiences-with-aws-elemental-inference/",
+    "date": "2026-02-24T18:55:11.000Z",
+    "source": "AWS Blog",
+    "type": "article",
+    "summary": "AWS Elemental Inference is a fully managed AI service that automatically transforms live and on-demand video broadcasts into vertical formats optimized for mobile and social platforms in real time, enabling broadcasters to reach audiences on TikTok, Instagram Reels, and YouTube Shorts without manual...",
+    "categories": [
+      "AWS",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "AWS Weekly Roundup: Claude Sonnet 4.6 in Amazon Bedrock, Kiro in GovCloud Regions, new Agent Plugins, and more (February 23, 2026)",
+    "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-claude-sonnet-4-6-in-amazon-bedrock-kiro-in-govcloud-regions-new-agent-plugins-and-more-february-23-2026/",
+    "date": "2026-02-23T16:56:24.000Z",
+    "source": "AWS Blog",
+    "type": "article",
+    "summary": "Last week, my team met many developers at Developer Week in San Jose. My colleague, Vinicius Senger delivered a great keynote about renascent software—a new way of building and evolving applications where humans and AI collaborate as co-developers using Kiro. Other colleagues, Du’An Lightfoot, Eliza...",
+    "categories": [
+      "AWS",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Spotlight on SIG Architecture: API Governance",
+    "url": "https://kubernetes.io/blog/2026/02/12/sig-architecture-api-spotlight/",
+    "date": "2026-02-12T00:00:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "This is the fifth interview of a SIG Architecture Spotlight series that covers the different\nsubprojects, and we will be covering SIG Architecture: API\nGovernance.\nIn this SIG Architecture spotlight we talked with Jordan Liggitt, lead\nof the API Governance sub-project.\nIntroduction\nFM: Hello Jordan,...",
+    "categories": []
+  },
+  {
+    "title": "Introducing Node Readiness Controller",
+    "url": "https://kubernetes.io/blog/2026/02/03/introducing-node-readiness-controller/",
+    "date": "2026-02-03T02:00:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "In the standard Kubernetes model, a node’s suitability for workloads hinges on a single binary \"Ready\" condition. However, in modern Kubernetes environments, nodes require complex infrastructure dependencies—such as network agents, storage drivers, GPU firmware, or custom health checks—to be fully o...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "New Conversion from cgroup v1 CPU Shares to v2 CPU Weight",
+    "url": "https://kubernetes.io/blog/2026/01/30/new-cgroup-v1-to-v2-cpu-conversion-formula/",
+    "date": "2026-01-30T16:00:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "I'm excited to announce the implementation of an improved conversion formula\nfrom cgroup v1 CPU shares to cgroup v2 CPU weight. This enhancement addresses\ncritical issues with CPU priority allocation for Kubernetes workloads when\nrunning on systems with cgroup v2.\nBackground\nKubernetes was originall...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "Ingress NGINX: Statement from the Kubernetes Steering and Security Response Committees",
+    "url": "https://kubernetes.io/blog/2026/01/29/ingress-nginx-statement/",
+    "date": "2026-01-29T00:00:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "In March 2026, Kubernetes will retire Ingress NGINX, a piece of critical infrastructure for about half of cloud native environments. The retirement of Ingress NGINX was announced for March 2026, after years of public warnings that the project was in dire need of contributors and maintainers. There w...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud",
+      "Security"
+    ]
+  },
+  {
+    "title": "Experimenting with Gateway API using kind",
+    "url": "https://kubernetes.io/blog/2026/01/28/experimenting-gateway-api-with-kind/",
+    "date": "2026-01-28T00:00:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "This document will guide you through setting up a local experimental environment with Gateway API on kind. This setup is designed for learning and testing. It helps you understand Gateway API concepts without production complexity.\nCaution:\nThis is an experimentation learning setup, and should not b...",
+    "categories": []
+  },
+  {
+    "title": "Cluster API v1.12: Introducing In-place Updates and Chained Upgrades",
+    "url": "https://kubernetes.io/blog/2026/01/27/cluster-api-v1-12-release/",
+    "date": "2026-01-27T16:00:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "Cluster API brings declarative management to Kubernetes cluster lifecycle, allowing users and platform teams to define the desired state of clusters and rely on controllers to continuously reconcile toward it.\nSimilar to how you can use StatefulSets or Deployments in Kubernetes to manage a group of ...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Headlamp in 2025: Project Highlights",
+    "url": "https://kubernetes.io/blog/2026/01/22/headlamp-in-2025-project-highlights/",
+    "date": "2026-01-22T02:00:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "This announcement is a recap from a post originally published on the Headlamp blog.\nHeadlamp has come a long way in 2025. The project has continued to grow – reaching more teams across platforms, powering new workflows and integrations through plugins, and seeing increased collaboration from the bro...",
+    "categories": []
+  },
+  {
+    "title": "Announcing the Checkpoint/Restore Working Group",
+    "url": "https://kubernetes.io/blog/2026/01/21/introducing-checkpoint-restore-wg/",
+    "date": "2026-01-21T18:00:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "The community around Kubernetes includes a number of Special Interest Groups (SIGs) and Working Groups (WGs) facilitating discussions on important topics between interested contributors. Today we would like to announce the new Kubernetes Checkpoint Restore WG focusing on the integration of Checkpoin...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "Uniform API server access using clientcmd",
+    "url": "https://kubernetes.io/blog/2026/01/19/clientcmd-apiserver-access/",
+    "date": "2026-01-19T18:00:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "If you've ever wanted to develop a command line client for a Kubernetes API,\nespecially if you've considered making your client usable as a kubectl plugin,\nyou might have wondered how to make your client feel familiar to users of kubectl.\nA quick glance at the output of kubectl options might put a d...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "Kubernetes v1.35: Restricting executables invoked by kubeconfigs via exec plugin allowList added to kuberc",
+    "url": "https://kubernetes.io/blog/2026/01/09/kubernetes-v1-35-kuberc-credential-plugin-allowlist/",
+    "date": "2026-01-09T18:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "Did you know that kubectl can run arbitrary executables, including shell\nscripts, with the full privileges of the invoking user, and without your\nknowledge? Whenever you download or auto-generate a kubeconfig, the\nusers[n].exec.command field can specify an executable to fetch credentials on\nyour beh...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "Kubernetes v1.35: Mutable PersistentVolume Node Affinity (alpha)",
+    "url": "https://kubernetes.io/blog/2026/01/08/kubernetes-v1-35-mutable-pv-nodeaffinity/",
+    "date": "2026-01-08T18:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "The PersistentVolume node affinity API\ndates back to Kubernetes v1.10.\nIt is widely used to express that volumes may not be equally accessible by all nodes in the cluster.\nThis field was previously immutable,\nand it is now mutable in Kubernetes v1.35 (alpha). This change opens a door to more flexibl...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "Kubernetes v1.35: A Better Way to Pass Service Account Tokens to CSI Drivers",
+    "url": "https://kubernetes.io/blog/2026/01/07/kubernetes-v1-35-csi-sa-tokens-secrets-field-beta/",
+    "date": "2026-01-07T18:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "If you maintain a CSI driver that uses service account tokens,\nKubernetes v1.35 brings a refinement you'll want to know about.\nSince the introduction of the TokenRequests feature,\nservice account tokens requested by CSI drivers have been passed to them through the volume_context field.\nWhile this ha...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Kubernetes v1.35: Extended Toleration Operators to Support Numeric Comparisons (Alpha)",
+    "url": "https://kubernetes.io/blog/2026/01/05/kubernetes-v1-35-numeric-toleration-operators/",
+    "date": "2026-01-05T18:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "Many production Kubernetes clusters blend on-demand (higher-SLA) and spot/preemptible (lower-SLA) nodes to optimize costs while maintaining reliability for critical workloads. Platform teams need a safe default that keeps most workloads away from risky capacity, while allowing specific workloads to ...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Kubernetes v1.35: New level of efficiency with in-place Pod restart",
+    "url": "https://kubernetes.io/blog/2026/01/02/kubernetes-v1-35-restart-all-containers/",
+    "date": "2026-01-02T18:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "The release of Kubernetes 1.35 introduces a powerful new feature that provides a much-requested capability: the ability to trigger a full, in-place restart of the Pod. This feature, Restart All Containers (alpha in 1.35), allows for an efficient way to reset a Pod's state compared to resource-intens...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Kubernetes 1.35: Enhanced Debugging with Versioned z-pages APIs",
+    "url": "https://kubernetes.io/blog/2025/12/31/kubernetes-v1-35-structured-zpages/",
+    "date": "2025-12-31T18:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "Debugging Kubernetes control plane components can be challenging, especially when you need to quickly understand the runtime state of a component or verify its configuration. With Kubernetes 1.35, we're enhancing the z-pages debugging endpoints with structured, machine-parseable responses that make ...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "Kubernetes v1.35: Watch Based Route Reconciliation in the Cloud Controller Manager",
+    "url": "https://kubernetes.io/blog/2025/12/30/kubernetes-v1-35-watch-based-route-reconciliation-in-ccm/",
+    "date": "2025-12-30T18:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "Up to and including Kubernetes v1.34, the route controller in Cloud Controller Manager (CCM)\nimplementations built using the k8s.io/cloud-provider library reconciles\nroutes at a fixed interval. This causes unnecessary API requests to the cloud provider when\nthere are no changes to routes. Other cont...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "Kubernetes v1.35: Introducing Workload Aware Scheduling",
+    "url": "https://kubernetes.io/blog/2025/12/29/kubernetes-v1-35-introducing-workload-aware-scheduling/",
+    "date": "2025-12-29T18:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "Scheduling large workloads is a much more complex and fragile operation than scheduling a single Pod,\nas it often requires considering all Pods together instead of scheduling each one independently.\nFor example, when scheduling a machine learning batch job, you often need to place each worker strate...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Kubernetes v1.35: Fine-grained Supplemental Groups Control Graduates to GA",
+    "url": "https://kubernetes.io/blog/2025/12/23/kubernetes-v1-35-fine-grained-supplementalgroups-control-ga/",
+    "date": "2025-12-23T18:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "On behalf of Kubernetes SIG Node, we are pleased to announce the graduation of fine-grained supplemental groups control to General Availability (GA) in Kubernetes v1.35!\nThe new Pod field, supplementalGroupsPolicy, was introduced as an opt-in alpha feature for Kubernetes v1.31, and then had graduate...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Kubernetes v1.35: Kubelet Configuration Drop-in Directory Graduates to GA",
+    "url": "https://kubernetes.io/blog/2025/12/22/kubernetes-v1-35-kubelet-config-drop-in-directory-ga/",
+    "date": "2025-12-22T18:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "With the recent v1.35 release of Kubernetes, support for a kubelet configuration drop-in directory is generally available.\nThe newly stable feature simplifies the management of kubelet configuration across large, heterogeneous clusters.\nWith v1.35, the kubelet command line argument --config-dir is p...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Avoiding Zombie Cluster Members When Upgrading to etcd v3.6",
+    "url": "https://kubernetes.io/blog/2025/12/21/preventing-etcd-zombies/",
+    "date": "2025-12-21T00:00:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "This article is a mirror of an original that was recently published to the official etcd blog.\nThe key takeaway?\nAlways upgrade to etcd v3.5.26 or later before moving to v3.6. This ensures your cluster is automatically repaired, and avoids zombie members.\nIssue summary\nRecently, the etcd community a...",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Kubernetes 1.35: In-Place Pod Resize Graduates to Stable",
+    "url": "https://kubernetes.io/blog/2025/12/19/kubernetes-v1-35-in-place-pod-resize-ga/",
+    "date": "2025-12-19T18:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "This release marks a major step: more than 6 years after its initial conception,\nthe In-Place Pod Resize feature (also known as In-Place Pod Vertical Scaling), first introduced as\nalpha in Kubernetes v1.27, and graduated to beta in Kubernetes v1.33, is now stable (GA) in Kubernetes\n1.35!\nThis gradua...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "Kubernetes v1.35: Job Managed By Goes GA",
+    "url": "https://kubernetes.io/blog/2025/12/18/kubernetes-v1-35-job-managedby-for-jobs-goes-ga/",
+    "date": "2025-12-18T18:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "In Kubernetes v1.35, the ability to specify an external Job controller (through .spec.managedBy) graduates to General Availability.\nThis feature allows external controllers to take full responsibility for Job reconciliation, unlocking powerful scheduling patterns like multi-cluster dispatching with ...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Kubernetes v1.35: Timbernetes (The World Tree Release)",
+    "url": "https://kubernetes.io/blog/2025/12/17/kubernetes-v1-35-release/",
+    "date": "2025-12-17T18:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "Editors: Aakanksha Bhende, Arujjwal Negi, Chad M. Crowell, Graziano Casto, Swathi Rao\nSimilar to previous releases, the release of Kubernetes v1.35 introduces new stable, beta, and alpha features. The consistent delivery of high-quality releases underscores the strength of our development cycle and ...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "Kubernetes v1.35 Sneak Peek",
+    "url": "https://kubernetes.io/blog/2025/11/26/kubernetes-v1-35-sneak-peek/",
+    "date": "2025-11-26T00:00:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "As the release of Kubernetes v1.35 approaches, the Kubernetes project continues to evolve. Features may be deprecated, removed, or replaced to improve the project's overall health. This blog post outlines planned changes for the v1.35 release that the release team believes you should be aware of to ...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "Kubernetes Configuration Good Practices",
+    "url": "https://kubernetes.io/blog/2025/11/25/configuration-good-practices/",
+    "date": "2025-11-25T00:00:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "Configuration is one of those things in Kubernetes that seems small until it's not. Configuration is at the heart of every Kubernetes workload.\nA missing quote, a wrong API version or a misplaced YAML indent can ruin your entire deploy.\nThis blog brings together tried-and-tested configuration best p...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Ingress NGINX Retirement: What You Need to Know",
+    "url": "https://kubernetes.io/blog/2025/11/11/ingress-nginx-retirement/",
+    "date": "2025-11-11T18:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "To prioritize the safety and security of the ecosystem, Kubernetes SIG Network and the Security Response Committee are announcing the upcoming retirement of Ingress NGINX. Best-effort maintenance will continue until March 2026. Afterward, there will be no further releases, no bugfixes, and no update...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud",
+      "Security"
+    ]
+  },
+  {
+    "title": "Announcing the 2025 Steering Committee Election Results",
+    "url": "https://kubernetes.io/blog/2025/11/09/steering-committee-results-2025/",
+    "date": "2025-11-09T20:10:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "The 2025 Steering Committee Election is now complete. The Kubernetes Steering Committee consists of 7 seats, 4 of which were up for election in 2025. Incoming committee members serve a term of 2 years, and all members are elected by the Kubernetes Community.\nThe Steering Committee oversees the gover...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "Gateway API 1.4: New Features",
+    "url": "https://kubernetes.io/blog/2025/11/06/gateway-api-v1-4/",
+    "date": "2025-11-06T17:00:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "Ready to rock your Kubernetes networking? The Kubernetes SIG Network community presented the General Availability (GA) release of Gateway API (v1.4.0)! Released on October 6, 2025, version 1.4.0 reinforces the path for modern, expressive, and extensible service networking in Kubernetes.\nGateway API ...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "OpenAI and Amazon ink $38B cloud computing deal  ",
+    "url": "https://techcrunch.com/2025/11/03/openai-and-amazon-ink-38b-cloud-computing-deal/",
+    "date": "2025-11-03T15:21:51.000Z",
+    "source": "TechCrunch Cloud",
+    "type": "article",
+    "summary": "OpenAI isn't done securing the AI infrastructure it needs to rapidly scale agentic workloads. The ChatGPT maker on Monday said it has reached a deal with Amazon to buy $38 billion in cloud computing services over the next seven years.",
+    "categories": [
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "7 Common Kubernetes Pitfalls (and How I Learned to Avoid Them)",
+    "url": "https://kubernetes.io/blog/2025/10/20/seven-kubernetes-pitfalls-and-how-to-avoid/",
+    "date": "2025-10-20T15:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "It’s no secret that Kubernetes can be both powerful and frustrating at times. When I first started dabbling with container orchestration, I made more than my fair share of mistakes enough to compile a whole list of pitfalls. In this post, I want to walk through seven big gotchas I’ve encountered (or...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Spotlight on Policy Working Group",
+    "url": "https://kubernetes.io/blog/2025/10/18/wg-policy-spotlight-2025/",
+    "date": "2025-10-18T00:00:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "(Note: The Policy Working Group has completed its mission and is no longer active. This article reflects its work, accomplishments, and insights into how a working group operates.)\nIn the complex world of Kubernetes, policies play a crucial role in managing and securing clusters. But have you ever w...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "Introducing Headlamp Plugin for Karpenter - Scaling and Visibility",
+    "url": "https://kubernetes.io/blog/2025/10/06/introducing-headlamp-plugin-for-karpenter/",
+    "date": "2025-10-06T00:00:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "Headlamp is an open‑source, extensible Kubernetes SIG UI project designed to let you explore, manage, and debug cluster resources.\nKarpenter is a Kubernetes Autoscaling SIG node provisioning project that helps clusters scale quickly and efficiently. It launches new nodes in seconds, selects appropri...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "Announcing Changed Block Tracking API support (alpha)",
+    "url": "https://kubernetes.io/blog/2025/09/25/csi-changed-block-tracking/",
+    "date": "2025-09-25T13:00:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "We're excited to announce the alpha support for a changed block tracking mechanism. This enhances\nthe Kubernetes storage ecosystem by providing an efficient way for\nCSI storage drivers to identify changed\nblocks in PersistentVolume snapshots. With a driver that can use the feature, you could benefit...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "Kubernetes v1.34: Pod Level Resources Graduated to Beta",
+    "url": "https://kubernetes.io/blog/2025/09/22/kubernetes-v1-34-pod-level-resources/",
+    "date": "2025-09-22T18:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "On behalf of the Kubernetes community, I am thrilled to announce that the Pod Level Resources feature has graduated to Beta in the Kubernetes v1.34 release and is enabled by default! This significant milestone introduces a new layer of flexibility for defining and managing resource allocation for yo...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "Kubernetes v1.34: Recovery From Volume Expansion Failure (GA)",
+    "url": "https://kubernetes.io/blog/2025/09/19/kubernetes-v1-34-recover-expansion-failure/",
+    "date": "2025-09-19T18:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "Have you ever made a typo when expanding your persistent volumes in Kubernetes? Meant to specify 2TB\nbut specified 20TiB? This seemingly innocuous problem was kinda hard to fix - and took the project almost 5 years to fix.\nAutomated recovery from storage expansion has been around for a while in beta...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Kubernetes v1.34: DRA Consumable Capacity",
+    "url": "https://kubernetes.io/blog/2025/09/18/kubernetes-v1-34-dra-consumable-capacity/",
+    "date": "2025-09-18T18:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "Dynamic Resource Allocation (DRA) is a Kubernetes API for managing scarce resources across Pods and containers.\nIt enables flexible resource requests, going beyond simply allocating N number of devices to support more granular usage scenarios.\nWith DRA, users can request specific types of devices ba...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Kubernetes v1.34: Pods Report DRA Resource Health",
+    "url": "https://kubernetes.io/blog/2025/09/17/kubernetes-v1-34-pods-report-dra-resource-health/",
+    "date": "2025-09-17T18:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "The rise of AI/ML and other high-performance workloads has made specialized hardware like GPUs, TPUs, and FPGAs a critical component of many Kubernetes clusters. However, as discussed in a previous blog post about navigating failures in Pods with devices, when this hardware fails, it can be difficul...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Kubernetes v1.34: Moving Volume Group Snapshots to v1beta2",
+    "url": "https://kubernetes.io/blog/2025/09/16/kubernetes-v1-34-volume-group-snapshot-beta-2/",
+    "date": "2025-09-16T18:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "Volume group snapshots were introduced\nas an Alpha feature with the Kubernetes 1.27 release and moved to Beta in the Kubernetes 1.32 release.\nThe recent release of Kubernetes v1.34 moved that support to a second beta.\nThe support for volume group snapshots relies on a set of\nextension APIs for group...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "Kubernetes v1.34: Decoupled Taint Manager Is Now Stable",
+    "url": "https://kubernetes.io/blog/2025/09/15/kubernetes-v1-34-decoupled-taint-manager-is-now-stable/",
+    "date": "2025-09-15T18:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "This enhancement separates the responsibility of managing node lifecycle and pod eviction into two distinct components.\nPreviously, the node lifecycle controller handled both marking nodes as unhealthy with NoExecute taints and evicting pods from them.\nNow, a dedicated taint eviction controller mana...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Kubernetes v1.34: Autoconfiguration for Node Cgroup Driver Goes GA",
+    "url": "https://kubernetes.io/blog/2025/09/12/kubernetes-v1-34-cri-cgroup-driver-lookup-now-ga/",
+    "date": "2025-09-12T18:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "Historically, configuring the correct cgroup driver has been a pain point for users running new\nKubernetes clusters. On Linux systems, there are two different cgroup drivers:\ncgroupfs and systemd. In the past, both the kubelet\nand CRI implementation (like CRI-O or containerd) needed to be configured...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Kubernetes v1.34: Mutable CSI Node Allocatable Graduates to Beta",
+    "url": "https://kubernetes.io/blog/2025/09/11/kubernetes-v1-34-mutable-csi-node-allocatable-count/",
+    "date": "2025-09-11T18:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "The functionality for CSI drivers to update information about attachable volume count on the nodes, first introduced as Alpha in Kubernetes v1.33, has graduated to Beta in the Kubernetes v1.34 release! This marks a significant milestone in enhancing the accuracy of stateful pod scheduling by reducin...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "Kubernetes v1.34: Use An Init Container To Define App Environment Variables",
+    "url": "https://kubernetes.io/blog/2025/09/10/kubernetes-v1-34-env-files/",
+    "date": "2025-09-10T18:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "Kubernetes typically uses ConfigMaps and Secrets to set environment variables,\nwhich introduces additional API calls and complexity,\nFor example, you need to separately manage the Pods of your workloads\nand their configurations, while ensuring orderly\nupdates for both the configurations and the work...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "Kubernetes v1.34: Snapshottable API server cache",
+    "url": "https://kubernetes.io/blog/2025/09/09/kubernetes-v1-34-snapshottable-api-server-cache/",
+    "date": "2025-09-09T18:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "For years, the Kubernetes community has been on a mission to improve the stability and performance predictability of the API server.\nA major focus of this effort has been taming list requests, which have historically been a primary source of high memory usage and heavy load on the etcd datastore.\nWi...",
+    "categories": [
+      "Kubernetes"
+    ]
+  },
+  {
+    "title": "Kubernetes v1.34: VolumeAttributesClass for Volume Modification GA",
+    "url": "https://kubernetes.io/blog/2025/09/08/kubernetes-v1-34-volume-attributes-class/",
+    "date": "2025-09-08T18:30:00.000Z",
+    "source": "Kubernetes Blog",
+    "type": "article",
+    "summary": "The VolumeAttributesClass API, which empowers users to dynamically modify volume attributes, has officially graduated to General Availability (GA) in Kubernetes v1.34. This marks a significant milestone, providing a robust and stable way to tune your persistent storage directly within Kubernetes.\nWh...",
+    "categories": [
+      "Kubernetes",
+      "AI/ML Cloud"
+    ]
+  },
+  {
+    "title": "For the first time, OpenAI models are available on AWS",
+    "url": "https://techcrunch.com/2025/08/05/for-the-first-time-openai-models-are-available-on-aws/",
+    "date": "2025-08-05T20:06:26.000Z",
+    "source": "TechCrunch Cloud",
+    "type": "article",
+    "summary": "This is a juicy competitive move for both companies after AWS faced an onslaught of criticism over its progress with AI.",
+    "categories": [
+      "AWS",
+      "AI/ML Cloud"
+    ]
+  }
+]
